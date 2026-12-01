@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.bak-*
+web-ui-frontend/references/upstream/boardui/UPSTREAM.md
+web-ui-frontend/references/upstream/boardui/references/

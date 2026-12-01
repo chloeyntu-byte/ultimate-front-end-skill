@@ -1,0 +1,1 @@
+emilkowalski/skill cdc447ac47ade70daa931b5134a56f9ba0b26e95 (MIT)；收 15 个 Web 相关子技能（SKILL.md 改名 GUIDE.md 防止被当成独立技能触发），未收 animate-expo、write-swift、ask-sonner、prototype、ask-emil

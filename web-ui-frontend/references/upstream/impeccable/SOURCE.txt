@@ -1,0 +1,1 @@
+pbakaus/impeccable b49177d32788f2dc585c42831d845dacf1ebed2c (Apache-2.0)；只收 reference/，未装 scripts 启动器与平台二进制（glibc 2.17 不保证可用）
